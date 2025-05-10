@@ -1,1 +1,19 @@
-Welcome to the scene-compass wiki!
+# Scene Compass Wiki
+
+Welcome to the Scene Compass documentation!
+
+Scene Compass is a lightweight Unity editor utility that helps you measure, bookmark, and navigate your scenes efficiently without breaking your workflow.
+
+## Contents
+
+- [Measure Tool](Measure-Tool.md)
+- [Bookmark System](Bookmark-System.md)
+- [Keyboard Shortcuts](Keyboard-Shortcuts.md)
+
+## Installation
+
+See the [README](https://github.com/simple-yet-efficient/scene-compass#installation) for installation instructions.
+
+## Support
+
+For support, bug reports, or feature requests, please [open an issue](https://github.com/simple-yet-efficient/scene-compass/issues) on our GitHub repository.
