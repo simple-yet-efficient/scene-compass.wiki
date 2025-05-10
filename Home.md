@@ -6,9 +6,9 @@ Scene Compass is a lightweight Unity editor utility that helps you measure, book
 
 ## Contents
 
-- [Measure Tool](Measure-Tool.md)
-- [Bookmark System](Bookmark-System.md)
-- [Keyboard Shortcuts](Keyboard-Shortcuts.md)
+- [Measure Tool](https://github.com/simple-yet-efficient/scene-compass/wiki/Measure-Tool)
+- [Bookmark System](https://github.com/simple-yet-efficient/scene-compass/wiki/Bookmark-System)
+- [Keyboard Shortcuts](https://github.com/simple-yet-efficient/scene-compass/wiki/Keyboard-Shortcuts)
 
 ## Installation
 

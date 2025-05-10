@@ -1,37 +1,59 @@
 # Measure Tool
 
-The Measure Tool allows you to quickly measure distances in your Unity scene. It's designed to be lightweight and intuitive, activating only when you need it without interrupting your workflow.
+The Measure Tool allows you to quickly measure distances in your Unity scenes without breaking your workflow.
 
-![Measure Tool Demo](images/measure_tool_demo.png)
+![Measure Tool Demo](https://github.com/simple-yet-efficient/scene-compass/blob/main/wiki/images/measure_tool_demo.png?raw=true)
+
+## Key Features
+
+* Instant distance measurements
+* Connected path measurements
+* Real-time distance feedback
+* Non-intrusive UI
+* Object snapping
 
 ## How to Use
 
-### Basic Measurements
+### Basic Measurement
 
-1. **Hold the `M` key** anywhere in the Scene view
-2. **Click once** to place your first point
-3. **Click again** to place your second point and see the measurement
-4. Release the `M` key to continue normal scene navigation
+1. Hold down the **M** key in the scene view
+2. Click to place the first measurement point
+3. Move your mouse to see the distance to the current mouse position
+4. Click again to place another measurement point
+5. Release the **M** key to exit measurement mode
 
-The tool displays:
-- Total distance between points
-- Breakdown of the X, Y, and Z components
+All measurements are displayed with distance labels in the scene view.
 
-### Path Measurements (Multiple Points)
+### Path Measurement
 
-1. **Hold `Shift+M`** in the Scene view
-2. **Click** to place your first point
-3. **Continue clicking** to add more points to your path
-4. The tool will show segment distances and total path length
+1. Hold down **Shift+M** in the scene view
+2. Click to place the first point of your path
+3. Click to place additional points along the path
+4. Each segment will be measured, and the total path length will be displayed
+5. Release the keys to exit measurement mode
 
-### Clearing Measurements
+### Modifiers
 
-- **Right-click** while holding `M` to clear all current measurements
+While measuring, you can use these additional modifiers:
 
-### Precision Tips
+* **Ctrl/Cmd** (while measuring): Snap to object centers
+* **Right-click** (while measuring): Clear all current measurement points
 
-- Hold `Ctrl` while clicking to snap measurements to object centers
-- For more precise measurements on surfaces, zoom in closer to your objects
+## Tips
+
+* Measurements are temporary and will disappear when you exit measurement mode
+* Use path measurements to calculate complex distances around obstacles
+* Combine with orbit and pan controls to measure in 3D space
+* For precise measurements of small objects, zoom in close before measuring
+
+## Keyboard Shortcuts
+
+| Action | Shortcut |
+|--------|----------|
+| Activate Measure Tool | Hold **M** |
+| Path Measurement Mode | Hold **Shift+M** |
+| Snap to Object Centers | Hold **Ctrl/Cmd** while measuring |
+| Clear Measurement Points | **Right-click** while measuring |
 
 ## Example Use Cases
 
