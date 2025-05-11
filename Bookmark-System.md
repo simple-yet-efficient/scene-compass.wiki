@@ -74,5 +74,5 @@ When clicking a bookmark from a different scene, you'll be prompted to open that
 
 | Action | Shortcut |
 |--------|----------|
-| Open Bookmarks Window | **Ctrl+B** / **Cmd+B** |
-| Create Bookmark | **Ctrl+Alt+Shift+B** | 
+| Open Bookmarks Window | **Alt+B** / **Option+B** |
+| Create Bookmark | **Alt+Shift+B** | 
