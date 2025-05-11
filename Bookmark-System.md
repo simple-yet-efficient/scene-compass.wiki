@@ -2,7 +2,7 @@
 
 The Bookmark System allows you to save and quickly navigate to important positions and GameObjects in your Unity scenes.
 
-![Bookmark System Demo](https://github.com/simple-yet-efficient/scene-compass/blob/main/wiki/images/bookmark_system_demo.png?raw=true)
+![Bookmark System Demo](https://i.ibb.co/mrs0S3gv/bookmark-system-demo.png)
 
 ## Key Features
 
