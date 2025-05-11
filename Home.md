@@ -1,7 +1,7 @@
 # Scene Compass Wiki
 
 <p align="center">
-   <img src="https://i.ibb.co/3mn09zVh/Blue-Futuristic-Appreciation-Certificate.png" alt="drawing" width="700"/>
+   <img src="https://i.ibb.co/3mn09zVh/Blue-Futuristic-Appreciation-Certificate.png" alt="Scene Compass" width="700"/>
 </p>
 
 Welcome to the Scene Compass documentation!
