@@ -2,7 +2,7 @@
 
 The Bookmark System allows you to save and quickly navigate to important positions and GameObjects in your Unity scenes.
 <p align="center">
-   <img src="https://i.ibb.co/mrs0S3gv/bookmark-system-demo.png" alt="drawing" width="500"/>
+   <img src="https://i.ibb.co/mrs0S3gv/bookmark-system-demo.png" alt="Bookmark System" width="500"/>
 </p>
 
 ## Key Features
