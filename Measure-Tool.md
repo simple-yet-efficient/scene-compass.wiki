@@ -2,7 +2,7 @@
 
 The Measure Tool allows you to quickly measure distances in your Unity scenes without breaking your workflow.
 
-![Measure Tool Demo](https://github.com/simple-yet-efficient/scene-compass/blob/main/wiki/images/measure_tool_demo.png?raw=true)
+![Measure Tool Demo](https://i.ibb.co/DHyRJTL4/image-1.png)
 
 ## Key Features
 
