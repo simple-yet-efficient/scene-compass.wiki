@@ -1,5 +1,9 @@
 # Scene Compass Wiki
 
+<p align="center">
+   <img src="https://i.ibb.co/3mn09zVh/Blue-Futuristic-Appreciation-Certificate.png" alt="drawing" width="700"/>
+</p>
+
 Welcome to the Scene Compass documentation!
 
 Scene Compass is a lightweight Unity editor utility that helps you measure, bookmark, and navigate your scenes efficiently without breaking your workflow.
